@@ -1,0 +1,7 @@
+body {
+    margin: 0 auto;
+    padding: 5vw;
+    background-color: rgb(255, 216, 216);
+    max-width: 800px;
+    font-family: "Google Sans", sans-serif;
+}
